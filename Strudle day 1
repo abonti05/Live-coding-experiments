@@ -1,0 +1,3 @@
+setcpm(60/4)
+sound("<numbers:6*4 jazz:6 crow*10 [casio:50 casio:5] numbers:7 jazz:3*2>*10 ")._punchcard()
+n("<2 1 3-5 [4 2] 3*2>*10").sound("clavisynth")._punchcard()
